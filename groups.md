@@ -9,3 +9,4 @@ example groups are: `⟨ℤ,+⟩`,`⟨ℚ+,⋅⟩`,[`⟨Sₙ,∘⟩`](Symmetric_
 > if `∘` is denoted `+`, then `e` is usually denoted `0` and `ā` as `-a`  
 > if `∘` is denoted `⋅`, then `e` is usually denoted `1` and `ā` as `a⁻¹`
 
+

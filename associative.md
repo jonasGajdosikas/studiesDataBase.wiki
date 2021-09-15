@@ -1,0 +1,2 @@
+The associative property is a property in binary operations in [group theory](groups) that the result does not change by rearranging the parentheses. That means the order in which said operations are performed does not matter as long the operands are in the same order.
+`(a*b)*c=a*(b*c) ∀ a,b,c∈G`

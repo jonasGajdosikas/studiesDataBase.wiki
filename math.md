@@ -1,6 +1,6 @@
 This is the page for math notes.
 
-[Math I](math1)
+# Math I
 * [Algebra](algebra)
 * [Differential and integral calculations in one variable](Diff_int_1)
 * [Statistics](statistics)

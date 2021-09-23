@@ -2,7 +2,7 @@
 ### Math I
 * [Algebra](algebra)
     * [Groups](groups)
-    * [Field](fields), [`ℚ,ℝ,ℂ`](rational_complex)
+    * [Field](fields)
     * [Probability theory](probability)
     * [Partial fraction decomposition, polynomials](polynomials)
 * [Differential and integral calculations in one variable](Diff_int_1)

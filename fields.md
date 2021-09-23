@@ -17,11 +17,11 @@ Examples
 > for any `x,y∈ℝ:x>y∨x=y∨x<y`
 > if `x>y∨x=y:x≥y`; `x<y∨x=y:x≤y`
 > Properties:
-> * (x≥y∧x≤y)⇒x=y (Antisymmetry)
-> * (x≤y∧y≤z)⇒x≤z (Transitivity)
-> *       x≤y⇒x+z≤y+z (Compatibility with +)
-> * (x≤y∧z≥0)⇒xz≤yz
-> * (x≤y∧z≤0)⇒xz≥yz (Compatibility with ⋅)
+> * `(x≥y∧x≤y)⇒x=y` (Antisymmetry)
+> * `(x≤y∧y≤z)⇒x≤z` (Transitivity)
+> *       `x≤y⇒x+z≤y+z` (Compatibility with +)
+> * `(x≤y∧z≥0)⇒xz≤yz`
+> * `(x≤y∧z≤0)⇒xz≥yz` (Compatibility with ⋅)
 
 ### Complex numbers
  In the set `ℂ=ℝ⨯ℝ` we define `(a,b)+(c,d)=(a+c,b+d)` and `(a,b)·(c,d)=(ac−bd,ad+bc)`. then `⟨ℂ,+,⋅⟩` is a field

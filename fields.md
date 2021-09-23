@@ -28,12 +28,12 @@ Examples
 > `(0,0)` is neutral with `+`; `(1,0)` is with `⋅`  
 > the multiplicative inverse of `(a,b)≠(0,0):(a,b)⁻¹=(a/[a²+b²],-b/[a²+b²])  
 > `(a,b)` is usually written as `a+bi`; `i²=-1`  
-The complex numbers can be described by their location in the Gaussian plane (x=real part, y=imaginary part)
+The complex numbers can be described by their location in the Gaussian plane (x=real part, y=imaginary part)  
 ![Complex plane](https://wumbo.net/figure/complex-number/figure-complex-plane-400-250.svg)  
 > Trigonometric representation: r=|α|, φ=arg(α); α=[|α|,arg(α)]=[r,φ]  
 > Multiplication: `α=[|α|,φ]`, `β=[|β|,ψ]`; `α⋅β=[|α|,φ]⋅[|β|,ψ]=[|β|⋅|α|,φ+ψ]`  
-> Especially for `αⁿ=[|α|ⁿ,nφ]`, for `n∈ℤ`
-> n-th root: `ωₙ=[ⁿ√(|α|),φ/n+2πk/n],k∈{0,1...n-1}`
+> Especially for `αⁿ=[|α|ⁿ,nφ]`, for `n∈ℤ`  
+> n-th root: `ωₙ=[ⁿ√(|α|),φ/n+2πk/n],k∈{0,1...n-1}`  
 
-A conjugate complex number to α, ᾱ = a-bi; αᾱ=a²+b²=|α|²
-Triangle inequality `|α|+|β|≥|α+β|`
+A conjugate complex number to α, ᾱ = a-bi; αᾱ=a²+b²=|α|²  
+Triangle inequality `|α|+|β|≥|α+β|`  

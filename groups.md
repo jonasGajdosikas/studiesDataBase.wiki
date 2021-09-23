@@ -9,4 +9,12 @@ example groups are: `⟨ℤ,+⟩`,`⟨ℚ+,⋅⟩`,[`⟨Sₙ,∘⟩`](Symmetric_
 > if `∘` is denoted `+`, then `e` is usually denoted `0` and `ā` as `-a`  
 > if `∘` is denoted `⋅`, then `e` is usually denoted `1` and `ā` as `a⁻¹`
 
+Generator (DE:Erzeugendensystem)
+> given `E⊆G for ⟨G,∘⟩`, then `E` is a generator if and only if there exists a way to write any member of `G` as a product (`∘`) of some members of `E` and/or their inverses
+
+Subgroup (DE:Untergruppe)
+> given `U⊆G for ⟨G,∘⟩`, then `⟨U,∘⟩` is a subgroup if
+> * `∀x,y∈U:x∘y∈U`
+> * `∀x∈U:x⁻¹∈U`
+
 

@@ -27,7 +27,7 @@ Examples
  In the set `ℂ=ℝ⨯ℝ` we define `(a,b)+(c,d)=(a+c,b+d)` and `(a,b)·(c,d)=(ac−bd,ad+bc)`. then `⟨ℂ,+,⋅⟩` is a field
 > `(0,0)` is neutral with `+`; `(1,0)` is with `⋅`  
 > the multiplicative inverse of `(a,b)≠(0,0):(a,b)⁻¹=(a/[a²+b²],-b/[a²+b²])  
-> `(a,b)` is usually written as `a+bi`; `i²=-1`  
+> `(a,b)` is usually written as `a+bi` ; `i²=-1`  
 The complex numbers can be described by their location in the Gaussian plane (x=real part, y=imaginary part)  
 ![Complex plane](https://wumbo.net/figure/complex-number/figure-complex-plane-400-250.svg)  
 

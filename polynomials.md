@@ -15,8 +15,9 @@ if 𝛼 is a root of p(x), then 𝛼̄ is also a root of p(x)
 a rational function f(x)/g(x) is rational, when f(x),g(x) are polynomials in ℝ
 ## Partial fraction decomposition
 Partial fraction decomposition is a special way of writing a rational function such that:
->f(x)/g(x)=p(x)∑ⱼ(fⱼ(x)/gⱼ(x))
-such that gⱼ(x) is an irreducible polynomial and fⱼ(x) is a polynomial of lesser degree than gⱼ(x)
+>f(x)/g(x)=p(x)∑ⱼ(fⱼ(x)/gⱼ(x))  
+
+where gⱼ(x) is an irreducible polynomial and fⱼ(x) is a polynomial of lesser degree than gⱼ(x)
 ### Approximation in proximity of x₀
 if |x-x₀|<1, then |x-x₀|ⁿ≪1 for sufficiently large n  
 one can get +- good approximations by ignoring higher powered terms when in proximity to x₀

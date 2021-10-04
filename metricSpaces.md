@@ -12,8 +12,8 @@ More specifically, it is a way to assign a value (distance) for any pair of two 
 > * d(P,Q) - distance between points P and Q
 > * B((x,y),r) - a ball around the point (x,y) with the radius r  
 ### Taxi metric  
-In taxi metric distance is defined as `d(p,q)=|xp-xq|+|yp-yq|`  
-> generalized metric `dₙ(P,Q)=ⁿ√(|xp-xq|ⁿ+|yp-yq|ⁿ)`, for 1≤n<+∞  
+In taxi metric distance is defined as `d(p,q)=|x.p-x.q|+|y.p-y.q|`  
+> generalized metric `dₙ(P,Q)=ⁿ√(|x.p-x.q|ⁿ+|y.p-y.q|ⁿ)`, for 1≤n<+∞  
 ### French railroad metric  
-
+d.railroad(P,Q)=d(P,O)+d(O,Q), where O is the origin
 

@@ -16,4 +16,13 @@ In taxi metric distance is defined as `d(p,q)=|x.p-x.q|+|y.p-y.q|`
 > generalized metric `dₙ(P,Q)=ⁿ√(|x.p-x.q|ⁿ+|y.p-y.q|ⁿ)`, for 1≤n<+∞  
 ### French railroad metric  
 d.railroad(P,Q)=d(P,O)+d(O,Q), where O is the origin
+## Week 2
+### What is the length of a path?  
+The length of a path is the curve integral for said path between P and Q  
+It is approximated by the sum `d(P,P1)+d(P1,P2)...d(Pn,Q)` with n intermediary points as n goes to infinity  
+### π in different metrics
+π in a metric is the length of B((0,0),1)
+## Week 3
+### Distance in 3 dimensions
+It is calculated the same way, but there is a third coordinate
 

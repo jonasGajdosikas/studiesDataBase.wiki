@@ -1,3 +1,4 @@
+[back](algebra)  
 # Polynomials
 ### Definition
 Given field K, K=ℝ or K=ℂ, then the polynomial p:K→K is defined by:

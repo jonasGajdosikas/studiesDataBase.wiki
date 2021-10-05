@@ -2,7 +2,7 @@
 ## Week 1
 ### What is a metric?
 A metric Space is a space (e.g. ℝ²) with a way to measure the distance between two points (usually P and Q).  
-In Euclidean space distance is given by `√((xₚ-xq)²+(yₚ-yq)²)`  
+In Euclidean space distance is given by `√((xp-xq)²+(yp-yq)²)`  
 More specifically, it is a way to assign a value (distance) for any pair of two points, that satisfies following conditions:
 * all distances are non-negative
 * it is symmetric `(d(P,Q)==d(Q,P))`
@@ -24,5 +24,8 @@ It is approximated by the sum `d(P,P1)+d(P1,P2)...d(Pn,Q)` with n intermediary p
 π in a metric is the length of B((0,0),1)
 ## Week 3
 ### Distance in 3 dimensions
-It is calculated the same way, but there is a third coordinate
+It is calculated the same way, but there is a third coordinate:
+> `√((xp-xq)²+(yp-yq)²+(zp-zq)²)`  
+### Arc length distance  
+The distance of two points on a sphere can be assigned to be the length of shortest arc connecting them.  
 

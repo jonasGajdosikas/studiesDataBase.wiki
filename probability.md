@@ -1,3 +1,4 @@
+[back](algebra)  
 # Probability space
 A probability space (Ω,𝓕(Ω),P) consists of three elements:
 1. Ω, the sample space(DE:Menge der Elementarereignisse), the set of all possible outcomes

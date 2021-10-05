@@ -40,7 +40,7 @@ John Conway described a notation system for wallpaper symmetry groups:
 Conway's "magic theorem" assigns a cost to each feature: `{M: (M-1)/M}, {*: 1}, {N: (N-1)/2N}, {⨯: 1}, {O: 2}`  
 The only possible wallpaper symmetry groups are those which cost adds up to exactly 2.  
 There are 17 such groups, which can be identified using [this](https://commons.wikimedia.org/wiki/Wallpaper_group_diagrams) diagram
-## Week 2
+## Week 3
 ### The geometry of a sphere
 A sphere is _compact_: that means it is not bounded and also finite (for example a plane is not compact)  
 A sphere has constant curvature (in contrast to e.g. a torus)  
@@ -54,3 +54,14 @@ Every polygonal tiling corresponds to a polyhedron
 There are 5 regular tilings of a sphere; they correspond to the 5 platonic solids  
 One can make additional tilings by subdividing the faces on a tiling. the tiling will preserve its symmetries if you respect the symmetries of the face. This can be reversed by merging faces  
 Another way to create more tilings is to dualise: faces become corners, corners - faces and the new edges are perpendicular to the old ones. Dualising is inverse to itself
+## Week 4
+### Spherical patterns and tilings
+For spherical patterns, the magic sum in Conway's formula will be strictly less than 2, 2 - 2/n, to be exact (n is the number of tiles)  
+There is a formula for the sum of external angles of a spherical triangle:
+> α+β+γ=360(1-A/2π)  
+it is related to Conway's magic formula
+### Hyperbolic plane
+It was discovered by russian mathematician Lobachevsky to prove that Euclid's 5th postulate is not derived from the first four (it says that if two straight lines both intersect a third line, if on any side the sum of angles is less than two right angles, then somewhere on that side both lines will intersect each other. It can alternatively be formulated as: there is only one line going through a given point, that doesn't lie on a given line, that is parallel to the given line).  
+The whole hyperbolic plane can be projected onto a Poincaré disk, with the circumference of the disk being at infinity  
+On a Poincaré disk a straight line connecting two points at infinity is a circle segment that is perpendicular to both of these points at the circumference, or a diameter of the disk (it can be viewed as an arc of a circle with infinite radius). Two straight lines can either intersect, meet at infinity or be parallel  
+There are 6 isometries in a hyperbolic space: the Identity, a reflection by a line (circle inversion), elliptic - rotation around a point in the plane (two reflections that intersect at the point of rotation), hyperbolic - translation along a line (reflection by two parallel lines, both perpendicular to the line of translation), parabolic - rotation by a point at infinity or a translation along a circle touching infinity (reflection by two parallel lines that meet at infinity), glide reflections - a combination of a reflection and an hyperbolic isometry

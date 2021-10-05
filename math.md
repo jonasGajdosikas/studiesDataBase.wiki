@@ -1,3 +1,4 @@
+[back](Home)
 This is the page for math notes.
 
 # Math I

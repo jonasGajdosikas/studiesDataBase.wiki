@@ -40,3 +40,17 @@ John Conway described a notation system for wallpaper symmetry groups:
 Conway's "magic theorem" assigns a cost to each feature: `{M: (M-1)/M}, {*: 1}, {N: (N-1)/2N}, {⨯: 1}, {O: 2}`  
 The only possible wallpaper symmetry groups are those which cost adds up to exactly 2.  
 There are 17 such groups, which can be identified using [this](https://commons.wikimedia.org/wiki/Wallpaper_group_diagrams) diagram
+## Week 2
+### The geometry of a sphere
+A sphere is _compact_: that means it is not bounded and also finite (for example a plane is not compact)  
+A sphere has constant curvature (in contrast to e.g. a torus)  
+Straight lines on a sphere are great circles (i.e. circles, whose center is the origin of the sphere)  
+The isometries of a sphere are: the identity, reflections, rotations and retroreflections  
+### Tilings on a sphere
+A tiling on a sphere covers the sphere with isometric copies of itself  
+The angles of a geometric shape on a sphere add up to more than they would on a plane  
+Meeting angles still add up to 360
+Every polygonal tiling corresponds to a polyhedron  
+There are 5 regular tilings of a sphere; they correspond to the 5 platonic solids  
+One can make additional tilings by subdividing the faces on a tiling. the tiling will preserve its symmetries if you respect the symmetries of the face. This can be reversed by merging faces  
+Another way to create more tilings is to dualise: faces become corners, corners - faces and the new edges are perpendicular to the old ones. Dualising is inverse to itself

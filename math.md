@@ -7,6 +7,9 @@ This is the page for math notes.
 * [Statistics](statistics)
 * [Normal differential equations](diff_eq_n)
 
+# Math II
+* [Vectors](vector)
+* [Matrices](matrix)
 
 useful pages:
 * mathematical symbols and graphics:
